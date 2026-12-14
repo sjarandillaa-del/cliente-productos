@@ -1,0 +1,79 @@
+.panel-container {
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: black;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: #1e293b;
+}
+
+.formulario-producto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.2rem;
+  background: black;
+  border-radius: 8px;
+  border: 5px;
+}
+
+.formulario-producto input {
+  padding: 0.65rem;
+  border: 1px solid white;
+  border-radius: 19px;
+  font-size: 0.95rem;
+}
+
+.btn-guardar {
+  grid-column: span 2;
+  padding: 0.75rem;
+  background-color: green;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.btn-guardar:hover {
+  background-color: white;
+}
+
+.tabla-productos {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+  border: 2px solid white;
+}
+
+.tabla-productos th,
+.tabla-productos td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid white;
+}
+
+.tabla-productos th {
+  background-color: green;
+  border-bottom: 1px solid black;
+}
+
+.estado-vacio {
+  text-align: center;
+  padding: 1.5rem;
+  color: #64748b;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.btn-eliminar {
+  background-color: red;
+  color: black;
+  border: 1px solid white;
+  padding: 0.4rem 0.75rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
