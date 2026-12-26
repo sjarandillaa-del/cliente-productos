@@ -1,4 +1,5 @@
-const API_URL = 'http://localhost:8080/api/productos';
+const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080';
+const API_URL = `${BASE_URL}/api/productos`;
 
 function obtenerCabeceras() {
   const token = localStorage.getItem('token');
